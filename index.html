@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CD BioSciences - Modifier Gene Therapy Pioneers</title>
+    <style>
+        /* CSS Reset & Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --primary-dark: #0F2942;     
+            --primary-light: #1A3D60;    
+            --accent-mint: #00C9A7;      
+            --accent-mint-hover: #00B395;
+            --pure-white: #FFFFFF;
+            --bg-light: #F4F7FA;         
+            --text-dark: #2C3E50;
+            --text-muted: #64748B;
+            --card-shadow: 0 10px 30px rgba(15, 41, 66, 0.05);
+            --glass-bg: rgba(15, 41, 66, 0.75);
+        }
+
+        body {
+            color: var(--text-dark);
+            background-color: var(--pure-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Utility Classes */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            color: var(--primary-dark);
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: 700;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background-color: var(--accent-mint);
+            margin: 12px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px auto;
+        }
+
+        /* Fixed Navigation Bar */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.90);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-box {
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+        }
+
+        .logo-main {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+
+        .logo-sub {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent-mint);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--primary-dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+            padding: 8px 0;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--accent-mint);
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background-color: var(--primary-dark);
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        /* Fullscreen Hero Gallery (CSS Slider) */
+        #home {
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slider-wrapper {
+            width: 300%;
+            height: 100%;
+            display: flex;
+            animation: slideAnimation 20s infinite ease-in-out;
+        }
+
+        .slide {
+            width: 100vw;
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+
+        .slide:nth-child(1) {
+            background-image: linear-gradient(rgba(15, 41, 66, 0.65), rgba(15, 41, 66, 0.4)), url('https://images.unsplash.com/photo-1532187643603-ba119ca4109e?auto=format&fit=crop&w=1920&q=80');
+        }
+        .slide:nth-child(2) {
+            background-image: linear-gradient(rgba(15, 41, 66, 0.7), rgba(15, 41, 66, 0.45)), url('https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=1920&q=80');
+        }
+        .slide:nth-child(3) {
+            background-image: linear-gradient(rgba(15, 41, 66, 0.65), rgba(15, 41, 66, 0.4)), url('https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=1920&q=80');
+        }
+
+        @keyframes slideAnimation {
+            0%, 28% { transform: translateX(0); }
+            33%, 61% { transform: translateX(-100vw); }
+            66%, 95% { transform: translateX(-200vw); }
+            100% { transform: translateX(0); }
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 5;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: var(--pure-white);
+            max-width: 900px;
+            padding: 40px;
+            background: rgba(15, 41, 66, 0.55);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            pointer-events: auto;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .hero-content h1 span {
+            color: var(--accent-mint);
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            margin-bottom: 35px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 300;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            background-color: var(--accent-mint);
+            color: var(--primary-dark);
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 201, 167, 0.4);
+        }
+
+        .hero-btn:hover {
+            background-color: var(--accent-mint-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 201, 167, 0.6);
+        }
+
+        /* Platform Section */
+        #platform {
+            background-color: var(--pure-white);
+        }
+
+        .platform-overview-box {
+            background: var(--bg-light);
+            border-left: 5px solid var(--accent-mint);
+            padding: 40px;
+            border-radius: 0 16px 16px 0;
+            margin-bottom: 60px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .platform-overview-box h3 {
+            font-size: 1.6rem;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        .platform-overview-box p {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            text-align: justify;
+        }
+
+        .platform-subheading {
+            font-size: 1.5rem;
+            color: var(--primary-dark);
+            margin: 40px 0 25px 0;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .advantage-card {
+            background: var(--pure-white);
+            border: 1px solid rgba(15, 41, 66, 0.06);
+            padding: 35px 25px;
+            border-radius: 12px;
+            box-shadow: var(--card-shadow);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .advantage-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-mint);
+        }
+
+        .advantage-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(0, 201, 167, 0.1);
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            color: var(--accent-mint);
+        }
+
+        .advantage-card h4 {
+            font-size: 1.25rem;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .advantage-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .application-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .app-item {
+            display: flex;
+            gap: 20px;
+            background: var(--bg-light);
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .app-num {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: rgba(0, 201, 167, 0.3);
+            line-height: 1;
+        }
+
+        .app-text h4 {
+            font-size: 1.3rem;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+        }
+
+        .app-text p {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        /* Pipeline Section */
+        #pipeline {
+            background-color: var(--bg-light);
+        }
+
+        .pipeline-table-container {
+            width: 100%;
+            overflow-x: auto;
+            background: var(--pure-white);
+            border-radius: 16px;
+            box-shadow: var(--card-shadow);
+            padding: 20px;
+        }
+
+        .pipeline-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            min-width: 900px;
+        }
+
+        .pipeline-table th {
+            padding: 18px 15px;
+            font-weight: 700;
+            color: var(--primary-dark);
+            border-bottom: 2px solid rgba(15, 41, 66, 0.08);
+            font-size: 1rem;
+        }
+
+        .pipeline-table td {
+            padding: 22px 15px;
+            border-bottom: 1px solid rgba(15, 41, 66, 0.04);
+            vertical-align: middle;
+        }
+
+        .cand-id {
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        .cand-tech {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .ind-title {
+            font-weight: 600;
+        }
+
+        /* Progress Bar Styles */
+        .stage-progress-container {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            position: relative;
+        }
+
+        .progress-track {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            width: 100%;
+            background: #E2E8F0;
+            height: 8px;
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .progress-fill {
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            background: var(--accent-mint);
+            border-radius: 4px;
+            box-shadow: 0 0 10px rgba(0, 201, 167, 0.5);
+        }
+
+        /* Fill states */
+        .fill-target { width: 10%; }
+        .fill-preclinical { width: 30%; }
+        .fill-phase1 { width: 50%; }
+        .fill-phase2 { width: 70%; }
+        .fill-phase3 { width: 90%; }
+
+        .stage-labels {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .stage-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #94A3B8;
+            text-align: center;
+        }
+
+        .stage-label.active {
+            color: var(--accent-mint);
+            font-weight: 700;
+        }
+
+        /* About Us Section */
+        #about {
+            background-color: var(--pure-white);
+        }
+
+        .about-wrapper {
+            display: grid;
+            grid-template-columns: 1.12fr 0.88fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--text-dark);
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+        }
+
+        .about-img {
+            width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            display: block;
+        }
+
+        .about-image-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 100px;
+            height: 100px;
+            border-top: 5px solid var(--accent-mint);
+            border-left: 5px solid var(--accent-mint);
+            border-radius: 16px 0 0 0;
+            z-index: -1;
+        }
+
+        /* FAQ Section (Accordion) */
+        #faq {
+            background-color: var(--bg-light);
+        }
+
+        .faq-wrapper {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--pure-white);
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: var(--card-shadow);
+            overflow: hidden;
+            border: 1px solid rgba(15, 41, 66, 0.03);
+        }
+
+        .faq-header {
+            padding: 22px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            user-select: none;
+            transition: background 0.3s;
+        }
+
+        .faq-header:hover {
+            background: rgba(0, 201, 167, 0.02);
+        }
+
+        .faq-question {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+            padding-right: 15px;
+        }
+
+        .faq-icon {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--accent-mint);
+            transition: transform 0.3s ease;
+        }
+
+        .faq-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background: var(--pure-white);
+        }
+
+        .faq-content {
+            padding: 0 30px 25px 30px;
+            color: var(--text-dark);
+            font-size: 1rem;
+            border-top: 1px solid rgba(0,0,0,0.02);
+            padding-top: 15px;
+            text-align: justify;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        /* Contact Us Section */
+        #contact {
+            background-color: var(--pure-white);
+        }
+
+        .contact-form-card {
+            background: var(--pure-white);
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 50px;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(15, 41, 66, 0.08);
+            border: 1px solid rgba(15, 41, 66, 0.05);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full-width {
+            grid-column: span 2;
+        }
+
+        .form-label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+
+        .form-input, .form-select, .form-textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #D1D5DB;
+            background-color: #F9FAFB;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus, .form-select:focus, .form-textarea:focus {
+            outline: none;
+            border-color: var(--accent-mint);
+            background-color: var(--pure-white);
+            box-shadow: 0 0 0 4px rgba(0, 201, 167, 0.12);
+        }
+
+        .form-textarea {
+            height: 140px;
+            resize: vertical;
+        }
+
+        .required-star {
+            color: #EF4444;
+            margin-left: 3px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background-color: var(--accent-mint);
+            color: var(--primary-dark);
+            border: none;
+            padding: 16px;
+            border-radius: 8px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 201, 167, 0.3);
+        }
+
+        .submit-btn:hover {
+            background-color: var(--accent-mint-hover);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(0, 201, 167, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: var(--pure-white);
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 4px solid var(--accent-mint);
+        }
+
+        footer p {
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* Responsive Design Rules */
+        @media (max-width: 1024px) {
+            .advantages-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .about-wrapper {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .about-image-wrapper {
+                max-width: 500px;
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 60px 20px;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            .hero-content p {
+                font-size: 1rem;
+            }
+            .advantages-grid, .application-grid, .form-grid {
+                grid-template-columns: 1fr;
+            }
+            .form-group.full-width {
+                grid-column: span 1;
+            }
+            .contact-form-card {
+                padding: 30px 20px;
+            }
+            
+            /* Mobile Navbar */
+            .menu-toggle {
+                display: flex;
+            }
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--pure-white);
+                flex-direction: column;
+                gap: 0;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s ease-in-out;
+            }
+            .nav-menu.open {
+                max-height: 400px;
+            }
+            .nav-menu li {
+                width: 100%;
+                text-align: center;
+                border-bottom: 1px solid rgba(0,0,0,0.03);
+            }
+            .nav-link {
+                display: block;
+                padding: 15px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo-box">
+                <span class="logo-main">CD BioSciences</span>
+                <span class="logo-sub">ModifierGen</span>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#platform" class="nav-link">Platform</a></li>
+                <li><a href="#pipeline" class="nav-link">Our Pipeline</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="home">
+        <div class="slider-wrapper">
+            <div class="slide"></div>
+            <div class="slide"></div>
+            <div class="slide"></div>
+        </div>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Evolution-Inspired Medicine: Pioneering <span>Modifier Gene Therapy</span></h1>
+                <p>CD BioSciences transcends the limitations of traditional treatments. Instead of focusing on primary mutations, our ModifierGen platform identifies and activates endogenous "protector genes" to restore cellular homeostasis and conquer severe neurological and metabolic rare diseases.</p>
+                <a href="#platform" class="hero-btn">Explore Our Platform</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="platform">
+        <div class="container">
+            <h2 class="section-title">ModifierGen™ Platform</h2>
+            <p class="section-subtitle">Breaking the single-target logic of traditional drug discovery to uncover natural protective factors and disease buffering networks hidden within the human genome.</p>
+            
+            <div class="platform-overview-box">
+                <h3>Platform Overview</h3>
+                <p>ModifierGen™ is CD BioSciences' proprietary high-throughput functional genomics and computational biology discovery platform. Traditional gene editing attempts to directly fix complex primary mutations, facing massive delivery and specificity hurdles. ModifierGen™ pioneers a new "Modifier Therapy" pathway: utilizing our custom high-sensitivity Cellular Screening Link, we track and isolate "Modifier Genes" across the genome that can antagonize, bypass, or restore function against primary disease genes. By pharmacologically activating or inhibiting these modifiers, we reverse disease pathology at its root.</p>
+            </div>
+
+            <h3 class="platform-subheading">Platform Advantages</h3>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h4>Overcoming Undruggability</h4>
+                    <p>Bypassing complex or undruggable primary mutations by targeting highly druggable modifier genes in downstream or parallel pathways, offering new hope for "incurable" diseases.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h4>Exceptional Safety Profile</h4>
+                    <p>Regulating natural modifier mechanisms to restore endogenous physiological homeostasis, significantly reducing off-target toxicities compared to exogenous gene insertion or disruption.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h4>High-Throughput Target Mining</h4>
+                    <p>ModifierGen™ integrates advanced multiplexed automated single-cell biological screening, reducing the cycle time for novel target identification and genetic validation by over 60%.</p>
+                </div>
+            </div>
+
+            <h3 class="platform-subheading">Platform Applications</h3>
+            <div class="application-grid">
+                <div class="app-item">
+                    <div class="app-num">01</div>
+                    <div class="app-text">
+                        <h4>Neurodegenerative Diseases</h4>
+                        <p>Targeting lysosomal clearance and lipid metabolism to block toxic protein accumulation in the brain, covering frontotemporal dementia (FTD) and complex neuropathies.</p>
+                    </div>
+                </div>
+                <div class="app-item">
+                    <div class="app-num">02</div>
+                    <div class="app-text">
+                        <h4>Severe Inborn Errors of Metabolism</h4>
+                        <p>Modulating secondary bypass enzymes to prevent the toxic accumulation of carbohydrates or intermediate substrates caused by primary defects (e.g., Galactosemia).</p>
+                    </div>
+                </div>
+                <div class="app-item">
+                    <div class="app-num">03</div>
+                    <div class="app-text">
+                        <h4>Mitochondrial & Polygenic Disorders</h4>
+                        <p>Activating mitochondrial modifiers and homeostasis regulators to repair cardiomyopathies and peripheral neuropathies driven by genetic mutations.</p>
+                    </div>
+                </div>
+                <div class="app-item">
+                    <div class="app-num">04</div>
+                    <div class="app-text">
+                        <h4>Broad-Spectrum Complex Pathologies</h4>
+                        <p>Expanding beyond rare genetic diseases by integrating population-scale human genetics to explore the protective efficacy of modifier drugs in widespread age-related or degenerative conditions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pipeline">
+        <div class="container">
+            <h2 class="section-title">Our Pipeline</h2>
+            <p class="section-subtitle">Leveraging novel frontier targets discovered through the ModifierGen™ platform, we are accelerating a series of highly penetrant, highly specific innovative therapeutic pipelines.</p>
+            
+            <div class="pipeline-table-container">
+                <table class="pipeline-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">Candidate / Mechanism</th>
+                            <th style="width: 25%;">Primary Indication</th>
+                            <th style="width: 55%;">Development & Clinical Stage (Target to Phase III)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <span class="cand-id">CDB-101</span>
+                                <span class="cand-tech">Lysosomal modifier (Brain-penetrant)</span>
+                            </td>
+                            <td>
+                                <span class="ind-title">Batten Disease / NPC / FTD</span>
+                            </td>
+                            <td>
+                                <div class="stage-progress-container">
+                                    <div class="progress-track">
+                                        <div class="progress-fill fill-phase1"></div>
+                                    </div>
+                                </div>
+                                <div class="stage-labels">
+                                    <span class="stage-label active">Target Discovery</span>
+                                    <span class="stage-label active">Preclinical</span>
+                                    <span class="stage-label active">Phase I/II</span>
+                                    <span class="stage-label">Phase III</span>
+                                    <span class="stage-label">NDA / BLA</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <span class="cand-id">CDB-204</span>
+                                <span class="cand-tech">GalK allosteric covalent inhibitor</span>
+                            </td>
+                            <td>
+                                <span class="ind-title">Severe Galactosemia</span>
+                            </td>
+                            <td>
+                                <div class="stage-progress-container">
+                                    <div class="progress-track">
+                                        <div class="progress-fill fill-preclinical"></div>
+                                    </div>
+                                </div>
+                                <div class="stage-labels">
+                                    <span class="stage-label active">Target Discovery</span>
+                                    <span class="stage-label active">Preclinical</span>
+                                    <span class="stage-label">Phase I/II</span>
+                                    <span class="stage-label">Phase III</span>
+                                    <span class="stage-label">NDA / BLA</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <span class="cand-id">CDB-309</span>
+                                <span class="cand-tech">Mitochondrial homeostasis ASO</span>
+                            </td>
+                            <td>
+                                <span class="ind-title">Inherited Cardiomyopathy</span>
+                            </td>
+                            <td>
+                                <div class="stage-progress-container">
+                                    <div class="progress-track">
+                                        <div class="progress-fill fill-preclinical"></div>
+                                    </div>
+                                </div>
+                                <div class="stage-labels">
+                                    <span class="stage-label active">Target Discovery</span>
+                                    <span class="stage-label active">Preclinical</span>
+                                    <span class="stage-label">Phase I/II</span>
+                                    <span class="stage-label">Phase III</span>
+                                    <span class="stage-label">NDA / BLA</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <span class="cand-id">CDB-412</span>
+                                <span class="cand-tech">Neurovascular modulating candidate</span>
+                            </td>
+                            <td>
+                                <span class="ind-title">Multiple Neuropathies & MacTel</span>
+                            </td>
+                            <td>
+                                <div class="stage-progress-container">
+                                    <div class="progress-track">
+                                        <div class="progress-fill fill-target"></div>
+                                    </div>
+                                </div>
+                                <div class="stage-labels">
+                                    <span class="stage-label active">Target Discovery</span>
+                                    <span class="stage-label">Preclinical</span>
+                                    <span class="stage-label">Phase I/II</span>
+                                    <span class="stage-label">Phase III</span>
+                                    <span class="stage-label">NDA / BLA</span>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <p class="section-subtitle">Pioneers in translating human genetic evolution into disruptive therapeutic solutions.</p>
+            
+            <div class="about-wrapper">
+                <div class="about-text">
+                    <h3>CD BioSciences Overview</h3>
+                    <p>CD BioSciences is an innovative multinational biopharmaceutical company at the forefront of international biotechnology, focusing on the development of "Modifier Therapy". Our core scientific foundation is rooted in a profound evolutionary biology insight: while natural mutations bestow genetic risks upon some individuals, they also evolve natural protective buffering switches in others. By uncovering these "hidden gifts of human evolution", we empower modern pharmacological intervention with entirely new weapons.</p>
+                    <p>Our scientific team comprises veteran scientists from top-tier genomics centers and core R&D departments of multinational pharmaceutical companies, possessing deep industrial expertise in brain-penetrant small molecule design, innovative covalent compound synthesis, and antisense oligonucleotide (ASO) development. Currently, we have established deep early-pipeline or platform-licensing co-development collaborations with several top global pharmaceutical giants, backed by strong capital support, as we drive our core platform assets toward global multi-center clinical trials.</p>
+                </div>
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80" alt="CD BioSciences Laboratory" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Detailed answers regarding the core technology and scientific logic behind CD BioSciences and the ModifierGen™ platform.</p>
+            
+            <div class="faq-wrapper">
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">1. What is Modifier Therapy, and how does it differ from traditional gene therapy?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Traditional gene therapies (e.g., gene replacement, CRISPR knockout) generally aim to directly repair or correct the primary mutated gene causing the disease. However, for many severe genetic and neurodegenerative diseases, the primary mutations are highly complex, or the target tissues are difficult to edit efficiently. Modifier Therapy does not target the primary disease-causing gene itself; instead, it acts on "another gene" in the genome—the Modifier Gene. By regulating the activity of the modifier gene, we can directly compensate for or block the toxicity caused by the primary mutation, restoring cellular and systemic health and functional balance at a macroscopic level.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">2. How are the core advantages of the ModifierGen™ platform realized?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            The core of the ModifierGen™ platform lies in solving the long-standing industry challenge of efficiently and scalably finding "hidden modifier genes" in living cells. We integrate proprietary single-cell gene functional knockout systems with deep learning computational biology models. By simulating hundreds of millions of cellular variations and survival confrontations, we can automatically and accurately search the entire genomic network for target nodes with natural disease-fighting properties, significantly increasing the success rate of novel target discovery and pipeline clinical translation.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">3. What main therapeutic modalities are involved in CD BioSciences' current R&D pipeline?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Our R&D pipeline is multimodal, depending on the biological characteristics of the targeted modifier genes. Currently, for neurodegenerative diseases and the lysosomal system, we focus on highly specific New Chemical Entities (NCEs) with excellent brain-penetrant capabilities. For certain specific organ tissues or metabolic pathway targets, we are also actively advancing highly customized gene regulators such as Antisense Oligonucleotides (ASOs).
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">4. Why did the company choose neurodegenerative and rare metabolic diseases as its initial pipeline?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            These diseases (such as Batten disease, Niemann-Pick disease, frontotemporal dementia, etc.) mostly have clear genetic primary drivers and manifest highly at the cell biology level as lysosomal dysfunction or mitochondrial homeostasis collapse. In the long evolutionary lineage of humans, the genetic buffering networks against the failure of these two organelles are the most abundant. Therefore, it is easiest to mine potent and long-lasting modifier target factors with high specificity in these fields, enabling us to provide urgently needed drug regimens to the clinic faster.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">5. Does CD BioSciences currently accept collaborative partnerships with pharmaceutical companies or academic institutions?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Yes, we always uphold an open and mutually beneficial R&D ecological collaboration philosophy. CD BioSciences provides a diversified collaboration framework: including utilizing the ModifierGen™ technology platform for customized high-throughput discovery of modifier genes for specific "undruggable targets" for our partners; and joint global clinical development and commercialization strategic partnerships for our existing proprietary preclinical or early clinical drug assets. Please contact us via the form below for specific business plans.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Have project collaboration intentions or technical inquiries? Please fill out the form below, and our senior scientists and business team will contact you within 24 hours.</p>
+            
+            <div class="contact-form-card">
+                <form id="contactForm" onsubmit="event.preventDefault(); alert('Thank you for your submission! Our team will process your request shortly.');">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="userName">Your Name<span class="required-star">*</span></label>
+                            <input class="form-input" type="text" id="userName" name="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="userPhone">Phone Number<span class="required-star">*</span></label>
+                            <input class="form-input" type="tel" id="userPhone" name="phone" placeholder="Enter your phone number" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label class="form-label" for="userEmail">E-mail Address<span class="required-star">*</span></label>
+                            <input class="form-input" type="email" id="userEmail" name="email" placeholder="example@company.com" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label class="form-label" for="services">Services Interested<span class="required-star">*</span></label>
+                            <select class="form-select" id="services" name="services" required>
+                                <option value="" disabled selected>Select your collaboration or inquiry intent</option>
+                                <option value="Platform Co-development">ModifierGen™ Platform Co-development</option>
+                                <option value="Pipeline In-Licensing">Pipeline In-Licensing / Out-Licensing</option>
+                                <option value="Investments">Investments & Strategic Financing</option>
+                                <option value="Academic Collaboration">Academic Collaboration & Translation</option>
+                                <option value="Careers">Careers / Job Application</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label class="form-label" for="description">Project Description</label>
+                            <textarea class="form-textarea" id="description" name="description" placeholder="Please detail your technical or collaborative ideas, disease areas, and specific requirements..."></textarea>
+                        </div>
+                    </div>
+                    <button class="submit-btn" type="submit">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="padding: 0;">
+            <p>© 2026 CD BioSciences. All Rights Reserved. Powered by ModifierGen™ Technology Network.</p>
+            <p style="font-size: 0.8rem; margin-top: 10px; color: rgba(255,255,255,0.4);">Disclaimer: The content on this website is for corporate informational purposes regarding scientific development and platform frameworks.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. FAQ Accordion Logic
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const header = item.querySelector('.faq-header');
+            const body = item.querySelector('.faq-body');
+            
+            header.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Close all other items
+                faqItems.forEach(otherItem => {
+                    otherItem.classList.remove('active');
+                    otherItem.querySelector('.faq-body').style.maxHeight = null;
+                });
+
+                if (!isActive) {
+                    item.classList.add('active');
+                    body.style.maxHeight = body.scrollHeight + "px";
+                }
+            });
+        });
+
+        // 2. Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu');
+        const navLinksList = document.getElementById('nav-links');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinksList.classList.toggle('open');
+            // Animate burger button simple toggle
+            const spans = mobileMenuBtn.querySelectorAll('span');
+            spans.forEach(span => span.style.backgroundColor = navLinksList.classList.contains('open') ? '#00C9A7' : '#0F2942');
+        });
+
+        // Close mobile menu when clicking a link
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navLinksList.classList.remove('open');
+            });
+        });
+
+        // 3. Dynamic Active Navigation Highlighting on Scroll
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+            const scrollPosition = window.scrollY + 120; // adding header offset
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
